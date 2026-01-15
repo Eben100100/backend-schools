@@ -1,0 +1,15 @@
+{
+  "name": "schoool",
+  "version": "1.0.0",
+  "description": "building  a scalable api for  a school  that will manage student data and teacher ",
+  "license": "ISC",
+  "author": "eben",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
